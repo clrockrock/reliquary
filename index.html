@@ -11,11 +11,11 @@
 <meta property="og:url" content="https://reliquary.xiancanglu.com/">
 <meta property="og:site_name" content="Ichor × Grace 战报档案馆">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://reliquary.xiancanglu.com/assets/ichor-v012-poster.jpg">
+<meta property="og:image" content="https://reliquary.xiancanglu.com/assets/ichor-v012-poster.jpg?v=2">
 <meta property="og:image:alt" content="Ichor v0.12.0 vs Grace 双架构战报海报">
 <meta name="twitter:title" content="神血 vs 恩典 · Ichor × Grace 战报档案馆">
 <meta name="twitter:description" content="一场仍在进行的编程语言军备竞赛：原帖、原图、数字与争议，持续存档更新。">
-<meta name="twitter:image" content="https://reliquary.xiancanglu.com/assets/ichor-v012-poster.jpg">
+<meta name="twitter:image" content="https://reliquary.xiancanglu.com/assets/ichor-v012-poster.jpg?v=2">
 <meta name="keywords" content="Ichor,Grace,yetone,egoist,编程语言,benchmark,基准测试,自举编译器,Blood,Rust">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#FAFAF8">
@@ -337,6 +337,15 @@
   </div>
 </section>
 
+<section id="live-feed">
+  <div class="wrap">
+    <p class="eyebrow">Live Feed · 自动抓取</p>
+    <h2>最新动态</h2>
+    <p class="section-note">由 GitHub Actions 每 6 小时自动抓取两家新帖存档，无需人工更新。<span id="feed-updated"></span></p>
+    <div id="feed-list"><p class="section-note">加载中…</p></div>
+  </div>
+</section>
+
 <section id="archive">
   <div class="wrap">
     <div class="sec-head"><span class="sec-no">05</span><h2>原始出处档案</h2></div>
@@ -404,3 +413,5 @@
 <script src="app.js"></script>
 </body>
 </html>
+
+<!-- reliquary-archive -->

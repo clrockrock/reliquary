@@ -119,3 +119,21 @@
     return document.querySelector('.tl-nav-item[href="#' + id + '"]');
   });
 })();
+
+/* reliquary-archive */
+
+// 最新动态：fetch 同源 data.json（GitHub Actions 自动更新）
+(function () {
+  var list = document.getElementById("feed-list");
+  if (!list) return;
+  fetch("data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+    var upd = document.getElementById("feed-updated");
+    if (upd && d.updated_at) upd.textContent = "上次抓取 " + d.updated_at.slice(0, 16).replace("T", " ") + " UTC。";
+    if (!d.posts || !d.posts.length) { list.innerHTML = '<p class="section-note">暂无新帖，抓取任务运行后自动出现。</p>'; return; }
+    list.innerHTML = d.posts.slice(0, 20).map(function (p) {
+      var esc = function (s) { return String(s || "").replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+      return '<article class="feed-item"><p class="feed-meta">@' + esc(p.author) + " · " + esc((p.created_at || "").slice(0, 25)) +
+        ' · <a href="' + esc(p.url) + '" target="_blank" rel="noopener">原帖 ↗</a></p><p>' + esc(p.text) + "</p></article>";
+    }).join("");
+  }).catch(function () { list.innerHTML = '<p class="section-note">动态数据尚未生成。</p>'; });
+})();

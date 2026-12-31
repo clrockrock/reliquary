@@ -259,3 +259,7 @@ html{scroll-behavior:smooth}
 .fighter .who a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line);transition:color .15s,text-decoration-color .15s}
 .fighter.cy .who a:hover{color:var(--teal);text-decoration-color:var(--teal)}
 .fighter.rd .who a:hover{color:var(--red);text-decoration-color:var(--red)}
+
+/* reliquary-archive */
+
+.feed-item{border-top:1px solid var(--line,#e5e2da);padding:14px 0}.feed-meta{font-family:'JetBrains Mono',monospace;font-size:12px;color:#8a8578;margin:0 0 6px}.feed-item p{margin:0;line-height:1.7}
