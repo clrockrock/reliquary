@@ -4,10 +4,21 @@
 import json, pathlib, urllib.request
 OUT = pathlib.Path(__file__).resolve().parent.parent / "data.json"
 def fetch(handle):
-    url = f"https://api.fxtwitter.com/{handle}/statuses?count=40"
-    req = urllib.request.Request(url, headers={"User-Agent": "reliquary-archive/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    url = f"https://api.fxtwitter.com/2/profile/{handle}/statuses?count=40&with_replies=1"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; reliquary-archive/1.0)", "Accept": "application/json"})
+    import time
+    last = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                d = json.load(r)
+            if d.get("code") == 200 and d.get("results"):
+                return d
+            last = d.get("code")
+        except Exception as e:
+            last = e
+        time.sleep(3 * (attempt + 1))
+    raise RuntimeError(f"FxEmbed transient failure: {last}")
 def main():
     data = {"updated_at": None, "posts": []}
     if OUT.exists():
