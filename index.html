@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>神血 vs 恩典 · Ichor × Grace 战报档案馆</title>
-<meta name="description" content="自 2026 年 12 月 28 日起，yetone 的 Ichor 与 egoist（localhost_4173）的 Grace 在 X 上展开编程语言军备竞赛，至今仍在更新：17/17 全胜海报、31/34 双架构反杀、240 字节 ELF。本站逐条存档原帖链接、原图与互动数据，持续追踪，并附第三方实测。">
+<meta name="description" content="自 2026 年 12 月 28 日起，yetone 的 Ichor 与 egoist（localhost_4173）的 Grace 在 X 上展开编程语言军备竞赛，至今仍在更新：17/17 全胜海报、31/34 双架构反杀、240 字节 ELF。本站逐条存档原帖链接、原图与互动数据，持续追踪。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="神血 vs 恩典 · Ichor × Grace 战报档案馆">
 <meta property="og:description" content="一场仍在进行的编程语言军备竞赛：原帖、原图、数字与争议，持续存档更新。">
@@ -18,16 +18,16 @@
 <meta name="twitter:image" content="https://reliquary.xiancanglu.com/assets/ichor-v012-poster.jpg?v=2">
 <meta name="keywords" content="Ichor,Grace,yetone,egoist,编程语言,benchmark,基准测试,自举编译器,Blood,Rust">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#FAFAF8">
+<meta name="theme-color" content="#070A14">
 <link rel="canonical" href="https://reliquary.xiancanglu.com/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Ichor × Grace 战报档案馆","alternateName":"神血 vs 恩典","url":"https://reliquary.xiancanglu.com/","description":"yetone 的 Ichor 与 egoist 的 Grace 编程语言军备竞赛战报档案：原帖、原图、数字与争议，持续更新，附第三方实测。","inLanguage":"zh-CN"}
+{"@context":"https://schema.org","@type":"WebSite","name":"Ichor × Grace 战报档案馆","alternateName":"神血 vs 恩典","url":"https://reliquary.xiancanglu.com/","description":"yetone 的 Ichor 与 egoist 的 Grace 编程语言军备竞赛战报档案：原帖、原图、数字与争议，持续更新。","inLanguage":"zh-CN"}
 </script>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='16' height='32' fill='%230E7C6B'/%3E%3Crect x='16' width='16' height='32' fill='%23E63312'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Cinzel:wght@700;900&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -37,45 +37,224 @@
   <div class="wrap">
     <a class="logo" href="#">ICHOR<span class="x">×</span>GRACE <span class="logo-sub">ARCHIVE</span></a>
     <nav>
-      <a href="#fighters">双选手</a><a href="#timeline">战报时间线</a><a href="#posters">海报展厅</a>
-      <a href="#disputes">争议与实测</a><a href="#archive">原始出处</a>
+      <a href="#timeline">时间线</a><a href="#fighters">双选手</a>
+      <a href="#disputes">争议与讨论</a><a href="#archive">原始出处</a>
     </nav>
   </div>
 </header>
 
-<div class="hero">
+<main>
+<section id="timeline">
+<div class="vs-bar"><div class="wrap">
+  <div class="team cy"><strong>ICHOR</strong><span>神血 · @yetone · 8 条</span></div>
+  <h1 aria-label="Ichor 对 Grace 战报时间线"><svg viewBox='0 0 200 200' aria-hidden='true'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop stop-color='#FFF1C2'/><stop offset='.45' stop-color='#D9AE55'/><stop offset='.7' stop-color='#8A6524'/><stop offset='1' stop-color='#F1D488'/></linearGradient><radialGradient id='d'><stop stop-color='#2A3152'/><stop offset='1' stop-color='#080A14'/></radialGradient></defs><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(0 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(15 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(30 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(45 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(60 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(75 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(90 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(105 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(120 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(135 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(150 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(165 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(180 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(195 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(210 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(225 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(240 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(255 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(270 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(285 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(300 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(315 100 100)'/><path d='M97 14L100 0L103 14Z' fill='url(#g)' transform='rotate(330 100 100)'/><path d='M97 14L100 7L103 14Z' fill='url(#g)' transform='rotate(345 100 100)'/><circle cx='100' cy='100' r='84' fill='url(#d)' stroke='url(#g)' stroke-width='6'/><circle cx='100' cy='100' r='74' fill='none' stroke='url(#g)' stroke-width='4' stroke-linecap='round' stroke-dasharray='0 9.3'/><circle cx='100' cy='100' r='66' fill='none' stroke='url(#g)'/><path d='M100 100Q76 70 100 38Q124 70 100 100' fill='none' stroke='#C79B48' stroke-opacity='.55' transform='rotate(0 100 100)'/><path d='M100 100Q76 70 100 38Q124 70 100 100' fill='none' stroke='#C79B48' stroke-opacity='.55' transform='rotate(60 100 100)'/><path d='M100 100Q76 70 100 38Q124 70 100 100' fill='none' stroke='#C79B48' stroke-opacity='.55' transform='rotate(120 100 100)'/><path d='M100 100Q76 70 100 38Q124 70 100 100' fill='none' stroke='#C79B48' stroke-opacity='.55' transform='rotate(180 100 100)'/><path d='M100 100Q76 70 100 38Q124 70 100 100' fill='none' stroke='#C79B48' stroke-opacity='.55' transform='rotate(240 100 100)'/><path d='M100 100Q76 70 100 38Q124 70 100 100' fill='none' stroke='#C79B48' stroke-opacity='.55' transform='rotate(300 100 100)'/><path d='M118 34L68 108H98L78 168L136 86H104Z' fill='url(#g)' stroke='#FFF6D8' stroke-width='1.5'/><path d='M118 34L98 98L104 86L78 168L98 108H68Z' fill='#FFF6D8' opacity='.75'/></svg></h1>
+  <div class="team rd"><strong>GRACE</strong><span>恩典 · @localhost_4173 · 7 条</span></div>
+</div></div>
+<div class="wrap">
+  <div class="tl-tools"><p>北京时间，最新在上。中间黄色为旁观者与第三方（4 条）。</p><button type="button" id="toggle-all">全部展开</button></div>
+  <div class="timeline"><h2 class="day"><span>12 月 31 日</span></h2><article class="node cy" id="node-19">
+        <div class="when"><b>12-31</b>15:11</div><div class="card">
+          <div class="meta"><span class="author">@yetone</span><span class="tag hot">最新战报 · 技术核查</span></div>
+          <h3>yetone 逐项核查 Grace 0.4.0 海报：没伪造，但五处是跑分特化</h3>
+          <p>收录理由：这是对上方「哥别来了」海报（Grace 0.4.0 vs Ichor 0.12.0，1.25×）的直接引用回击，争议从版本差升级到通用性与健全性。yetone 先承认 Grace 没有伪造跑分、没篡改 benchmark 源码，Zen 5 AVX-512 分发、多线程并行编译（自举 196ms）和 197 B ELF64 确实扎实；再逐项拆海报里拉开 1.2×–3.3× 的项目：spectral_norm 的外层向量化 Pass 存在可复现的静默误编译（称 v0.4.2 仍未修复，合法程序 release 版算出 0 而非 49994880）；BinaryHeap 实为面向批量 push/pop 的离线排序结构，换成交替 pop/push 的优先队列负载后 Ichor 快 3.36×；JSON 大文件 parse() 只校验不建索引，读 1 个字段即反转（Ichor 快 2.12×）；sieve/quicksort 依赖固定代码形状的模板替换，改等价写法即大幅变慢；HashMap 默认无种子，带种子的 SecureMap 口径下 Ichor 快 4.67×。以上均为 yetone 单方核查与同机复现宣称，Grace 方截至本轮抓取尚未回应。</p>
+          <div class="claims"><span class="claim">指控 <b>静默误编译</b></span><span class="claim">heap 交替负载 <b>Ichor 3.36×</b></span><span class="claim">JSON 读 1 字段 <b>Ichor 2.12×</b></span></div>
+          <div class="foot"><span class="eng">8 likes · 1,502 views</span><a href="https://x.com/yetone/status/2138533581656039564" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node rd" id="node-18">
+        <div class="when"><b>12-31</b>10:33</div><div class="card">
+          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">海报回敬</span></div>
+          <h3>「哥别来了」——Grace 0.4.0 海报回敬 Ichor v0.12.0</h3>
+          <p>Grace 方引用 Ichor v0.12.0 战报帖，只回四个字，附一张新海报：Grace 0.4.0 vs Ichor 0.12.0（Ryzen 7 9700X），宣称 17 项赢 14 项、几何均值 1.25×，sieve_50m 3.26×、heap 2.85×；静态 ELF64 压到 197 B（vs Ichor 240 B），自举 196ms，冷编译 6/6。输掉的三项是 mandelbrot、tail_lcg、nbody。版本差这张牌这次轮到 Grace 打——但对手已经是最新版。</p>
+          <div class="claims"><span class="claim"><b>14/17 胜出</b></span><span class="claim">几何均值 <b>1.25×</b></span><span class="claim">ELF <b>197 B vs 240 B</b></span></div>
+          <div class="thumbs"><figure><img src="assets/grace-v040-poster.jpg" alt="Grace 0.4.0 vs Ichor 0.12.0 海报" loading="lazy" data-cap="原帖海报 · @localhost_4173 12-31 10:33"></figure></div>
+          <div class="foot"><span class="eng">37 likes · 4,494 views</span><a href="https://x.com/localhost_4173/status/2138463584980197421" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node cy" id="node-17">
+        <div class="when"><b>12-31</b>08:56</div><div class="card">
+          <div class="meta"><span class="author">@yetone</span><span class="tag">战报</span></div>
+          <h3>Ichor v0.12.0「双架构直接打穿」：31/34 胜出</h3>
+          <p>引用 Grace 那张「遥遥领先」海报正面回击。vs Grace v0.3.9（Apple M6 ARM64）标准库 8/8 全胜、代码生成 8/9；vs v0.3.8（Linux x86-64）代码生成 9/9 全胜、标准库 6/8、冷编译 6/6（含全量自举 2.72s vs 3.05s）。也诚实标注了边界：Grace 在 M6 上加了多线程并行自举，sha256/sort 仍有微差。Grace 随后以 v0.4.0 海报回敬，见上方最新节点。</p>
+          <div class="claims"><span class="claim"><b>31/34 胜出</b></span><span class="claim">ARM64 标准库 <b>0.78×</b></span><span class="claim">x64 代码生成 <b>0.71×</b></span></div>
+          <div class="foot"><span class="eng">44 likes · 11,396 views</span><a href="https://x.com/yetone/status/2138439231605465359" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node cy" id="node-16">
+        <div class="when"><b>12-31</b>05:49</div><div class="card">
+          <div class="meta"><span class="author">@yetone</span><span class="tag hot">反杀</span></div>
+          <h3>Ichor v0.8.0：用 Grace 自己的脚本重跑，「6/6 赛道全部反杀」</h3>
+          <p>yetone 直接拿 Grace v0.3.8 官方的 paired ABBA 压测脚本，bench/*.ichor 一行未改，在双架构重跑：极简静态 ELF64 240 字节 vs Grace 5,712 字节（小 23.8×）；ARM64 标准库几何均值 0.82×、代码生成 0.88×–0.92×；x86-64 代码生成 0.82×；冷编译双架构 6/6 全胜。</p>
+          <div class="claims"><span class="claim"><b>6/6 赛道反杀</b></span><span class="claim">ELF <b>240 B vs 5,712 B</b></span><span class="claim">冷编译 <b>6/6</b></span></div>
+          <div class="thumbs"><figure><img src="assets/ichor-v08-poster.jpg" alt="Ichor v0.8 战报图" loading="lazy" data-cap="原帖战报图 · @yetone 12-31 05:49"></figure></div>
+          <div class="foot"><span class="eng">48 likes · 10,877 views</span><a href="https://x.com/yetone/status/2138392049514934467" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><h2 class="day"><span>12 月 30 日</span></h2><article class="node cy" id="node-15">
+        <div class="when"><b>12-30</b>23:48</div><div class="card">
+          <div class="meta"><span class="author">@yetone</span><span class="tag">第三方下场</span></div>
+          <h3>「我就不浪费 token 了，这次都不用我出牌」</h3>
+          <p>yetone 转评 Grace「遥遥领先」海报，附上第三方语言 Sidra 0.9 vs Grace 0.2.17 的 TOML &amp; YAML 图：Sidra 宣称 TOML 快 Grace 2.2×、YAML 快 2.6×。Grace 作者三分钟后回复：「那是旧版，@nameoverflow_ 更新一下」——版本差攻防已经变成双方的口头禅。</p>
+          <div class="claims"><span class="claim">Sidra TOML <b>2.2× Grace</b></span><span class="claim">YAML <b>2.6× Grace</b></span></div>
+          <div class="thumbs"><figure><img src="assets/sidra-vs-grace.jpg" alt="Sidra vs Grace TOML 与 YAML 对比图" loading="lazy" data-cap="原帖配图 · @yetone 12-30 23:48"></figure></div>
+          <div class="foot"><span class="eng">93 likes · 33,060 views</span><a href="https://x.com/yetone/status/2138301184561823767" target="_blank" rel="noopener">原帖 ↗</a><a href="https://x.com/localhost_4173/status/2138301846569861450" target="_blank" rel="noopener">回应帖 ↗</a></div>
+        </div>
+      </article><article class="node rd" id="node-14">
+        <div class="when"><b>12-30</b>20:50</div><div class="card">
+          <div class="meta"><span class="author">@localhost_4173</span><span class="tag hot">主海报</span></div>
+          <h3>「最新版性能对比，Grace 遥遥领先」</h3>
+          <p>Grace 0.3.6 vs Ichor 0.4.1，Ryzen 7 9700X，17 项全胜、几何均值 4.21×：mandelbrot 28.1×、sha256 22×、base64 13.2×。注意——<b>打的是旧版 Ichor</b>，此时 Ichor 已迭代多版。海报全文见下方展厅。</p>
+          <div class="claims"><span class="claim"><b>17/17 全胜</b></span><span class="claim">几何均值 <b>4.21×</b></span><span class="claim">mandelbrot <b>28.1×</b></span></div>
+          <div class="foot"><span class="eng">54 likes · 59,890 views</span><a href="https://x.com/localhost_4173/status/2138256340980301979" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node rd" id="node-13">
+        <div class="when"><b>12-30</b>18:39</div><div class="card">
+          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">自嘲</span></div>
+          <h3>「我的妈呀，GitHub 怎么标记了我刚造一天的 slop 语言」</h3>
+          <p>GitHub 把 Grace 识别成了一种语言。作者把 slop 这个骂名直接认领成梗。</p>
+          <div class="thumbs">
+            <figure><img src="assets/grace-slop-1.jpg" alt="Grace slop 帖配图 1" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-30 18:39"></figure>
+            <figure><img src="assets/grace-slop-2.jpg" alt="Grace slop 帖配图 2" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-30 18:39"></figure>
+          </div>
+          <div class="foot"><span class="eng">78 likes · 19,023 views</span><a href="https://x.com/localhost_4173/status/2138223373708914693" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node rd" id="node-12">
+        <div class="when"><b>12-30</b>14:30</div><div class="card">
+          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">纯粹叙事</span></div>
+          <h3>「Grace v0.3 替换掉了 LLVM 和 C 运行时，现在一切都是用 Grace 自身编译，零外部依赖」</h3>
+          <p>15 分钟后 Grace 方回应质疑的方式是发新版：追平 Ichor 的「零外部依赖」叙事。</p>
+          <div class="thumbs"><figure><img src="assets/grace-v03-cover.jpg" alt="Grace v0.3 帖视频封面" loading="lazy" data-cap="原帖视频封面帧 · @localhost_4173 12-30 14:30"></figure></div>
+          <div class="foot"><span class="eng">43 likes · 6,924 views</span><a href="https://x.com/localhost_4173/status/2138160656918683972" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node am" id="node-11">
+        <div class="when"><b>12-30</b>14:15</div><div class="card">
+          <div class="meta"><span class="author">@unixzii</span><span class="tag hot">旁观者开炮</span></div>
+          <h3>「这些语言，包括那什么很快的编译器，有一个算一个都是 ai slop」</h3>
+          <p>本来想学习新兴语言，结果把 GPT 都看笑了。5.4 万浏览——质疑方的声音和战报本身传播量同级。</p>
+          <div class="thumbs">
+            <figure><img src="assets/unixzii-1.jpg" alt="unixzii 帖配图 1" loading="lazy" data-cap="原帖配图 · @unixzii 12-30 14:15"></figure>
+            <figure><img src="assets/unixzii-2.jpg" alt="unixzii 帖配图 2" loading="lazy" data-cap="原帖配图 · @unixzii 12-30 14:15"></figure>
+            <figure><img src="assets/unixzii-3.jpg" alt="unixzii 帖配图 3" loading="lazy" data-cap="原帖配图 · @unixzii 12-30 14:15"></figure>
+            <figure><img src="assets/unixzii-4.jpg" alt="unixzii 帖配图 4" loading="lazy" data-cap="原帖配图 · @unixzii 12-30 14:15"></figure>
+          </div>
+          <div class="foot"><span class="eng">240 likes · 53,606 views</span><a href="https://x.com/unixzii/status/2138156938890465494" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node cy" id="node-10">
+        <div class="when"><b>12-30</b>04:13</div><div class="card">
+          <div class="meta"><span class="author">@yetone</span><span class="tag">三方实测</span></div>
+          <h3>Ichor 0.1.0 vs Grace 0.2.17 vs Blood 0.0.26</h3>
+          <p>发布 17 分钟后补三方同机实测（M4 Pro，13/13 校验和比特一致）：8 项标准库比 Grace 快 1.17×；等价计算量的代码生成比 Grace 快 1.04×。同时反汇编指控 Grace 对 tail_lcg 用了 O(log N) 快速幂、对 vec_sum 做了 500 轮循环外提——<b>「算法级优化算不算作弊」成为核心争议</b>。</p>
+          <div class="claims"><span class="claim">标准库 <b>1.17× Grace</b></span><span class="claim">代码生成 <b>1.04× Grace</b></span><span class="claim">churn <b>4.73×</b></span></div>
+          <div class="foot"><span class="eng">24 likes · 19,107 views</span><a href="https://x.com/yetone/status/2138005395037921434" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node cy" id="node-9">
+        <div class="when"><b>12-30</b>03:56</div><div class="card">
+          <div class="meta"><span class="author">@yetone</span><span class="tag hot">全场最高传播</span></div>
+          <h3>「造完了。新的系统级编程语言：Ichor（神血）。」</h3>
+          <p>Ichor 正式发布。编译器、运行时、自举器、测试框架、Wasm32 后端、压测框架到零 JS 官网生成器，整个仓库 100% 纯 .ichor，0 行 Go/C/Rust/Python/Shell/JS，Stage-1 == Stage-2 字节级不动点。双轨基准：纯标量轨几何平均 0.95× Clang -O3 的 C、1.20× Go。</p>
+          <div class="claims"><span class="claim">纯标量 <b>0.95× Clang C</b></span><span class="claim"><b>1.20× Go 1.25</b></span><span class="claim">防作弊审计 <b>14/14</b></span></div>
+          <div class="thumbs"><figure><img src="assets/ichor-launch.jpg" alt="Ichor 发布帖配图" loading="lazy" data-cap="原帖配图（视频封面）· @yetone 12-30 03:56"></figure></div>
+          <div class="foot"><span class="eng">716 likes · 164,247 views</span><a href="https://x.com/yetone/status/2138001161890476321" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><h2 class="day"><span>12 月 29 日</span></h2><article class="node am" id="node-8">
+        <div class="when"><b>12-29</b>00:19</div><div class="card">
+          <div class="meta"><span class="author">@brombinmirko</span><span class="tag hot">方法论指控</span></div>
+          <h3>Foundation 下场：10/12 快过 Grace 与 Blood——并指出溢出检查不对等</h3>
+          <p>第三方语言 Foundation 1.7.5 作者拿同样的程序在自己机器上重跑，宣称 12 项赢 10 项、2 项持平。更重要的是他指出：<b>原图里 Grace 关了溢出检查，Blood 却开着</b>。这是整场战争第一条具体的方法论指控。</p>
+          <div class="claims"><span class="claim">Foundation <b>10/12 胜</b></span><span class="claim">指控 <b>溢出检查开/关不对等</b></span></div>
+          <div class="foot"><span class="eng">22 likes · 1,627 views</span><a href="https://x.com/brombinmirko/status/2137584236613775685" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><h2 class="day"><span>12 月 28 日 · 开战</span></h2><article class="node rd" id="node-7">
+        <div class="when"><b>12-28</b>21:36</div><div class="card">
+          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">标准库扩军</span></div>
+          <h3>「Grace 语言标准库加入了 TOML &amp; YAML，比 Rust 快 30x 🤣」</h3>
+          <p>战场从代码生成扩到标准库。30 倍这个量级后来成为 Grace 海报的招牌数字风格。</p>
+          <div class="claims"><span class="claim">宣称 <b>TOML/YAML 30× Rust</b></span></div>
+          <div class="thumbs"><figure><img src="assets/grace-toml.jpg" alt="Grace TOML 帖配图" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-28 21:36"></figure></div>
+          <div class="foot"><span class="eng">26 likes · 9,232 views</span><a href="https://x.com/localhost_4173/status/2137543146112471057" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node cy" id="node-6">
+        <div class="when"><b>12-28</b>19:21</div><div class="card">
+          <div class="meta"><span class="author">@yetone</span><span class="tag">Ichor 亮相</span></div>
+          <h3>Head-to-head telemetry vs Grace 0.2.5</h3>
+          <p>Ichor 尚未正式发布，yetone 先发一份英文遥测报告：Apple M4 Pro、7 轮 ABBA、8/8 校验和 bit-exact、8/8 Kampfer 防作弊健全性审计。工程报告体的打法从第一帖就定型。</p>
+          <div class="claims"><span class="claim">校验和 <b>8/8 bit-exact</b></span><span class="claim">防作弊审计 <b>8/8</b></span></div>
+          <div class="foot"><span class="eng">3 likes · 3,172 views</span><a href="https://x.com/yetone/status/2137509308124586434" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node am" id="node-5">
+        <div class="when"><b>12-28</b>17:10</div><div class="card">
+          <div class="meta"><span class="author">@kenpusney</span><span class="tag">梗扩散</span></div>
+          <h3>「在 yetone 老师的启发下搞出来这个面向 benchmark 的编程语言。627x Grace」</h3>
+          <p>梗开始扩散：人人造一门「面向跑分」的语言来刷倍数。此后还出现了 TAS（面向 Any% 跑分）等同类作品——大家心知肚明，这是半认真半玩梗的军备竞赛。</p>
+          <div class="claims"><span class="claim">宣称 <b>627× Grace</b></span></div>
+          <div class="foot"><span class="eng">18 likes · 3,827 views</span><a href="https://x.com/kenpusney/status/2137476376337015113" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node am" id="node-4">
+        <div class="when"><b>12-28</b>11:20</div><div class="card">
+          <div class="meta"><span class="author">@daisypetalstop</span><span class="tag">旁观者质疑</span></div>
+          <h3>「经典 cherry pick 一个 benchmark 然后 claim 超越了 abcdefg」</h3>
+          <p>第一条质疑出现。Grace 作者的回应不是解释方法论，而是回了一句「你怎么黑 blood」——把质疑转嫁给被比较的对象。</p>
+          <div class="foot"><span class="eng">1 likes · 3,036 views</span><a href="https://x.com/daisypetalstop/status/2137388204080902410" target="_blank" rel="noopener">质疑帖 ↗</a><a href="https://x.com/localhost_4173/status/2137411965911970231" target="_blank" rel="noopener">回应帖 ↗</a></div>
+        </div>
+      </article><article class="node rd" id="node-3">
+        <div class="when"><b>12-28</b>11:08</div><div class="card">
+          <div class="meta"><span class="author">@localhost_4173</span><span class="tag hot">高传播</span></div>
+          <h3>「最多能比 blood 快三倍的语言来了 🤣」</h3>
+          <p>两小时后加码：从「比 Blood 强」到「最多快三倍」。7.3 万浏览，是 Grace 方传播最高的一帖。</p>
+          <div class="claims"><span class="claim">宣称 <b>≤3× Blood</b></span></div>
+          <div class="thumbs"><figure><img src="assets/grace-3x.jpg" alt="Grace 三倍帖配图" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-28 11:08"></figure></div>
+          <div class="foot"><span class="eng">84 likes · 73,485 views</span><a href="https://x.com/localhost_4173/status/2137385195011772734" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node cy" id="node-2">
+        <div class="when"><b>12-28</b>09:18</div><div class="card">
+          <div class="meta"><span class="author">@yetone</span><span class="tag">调侃</span></div>
+          <h3>「实现一个比 Grace 好 100 倍的编程语言——提示词已经准备好了」</h3>
+          <p>yetone 转评 Grace 的开局帖，半开玩笑地亮出提示词。此时没人知道他手里已经有一门快造完的语言。</p>
+          <div class="foot"><span>转评</span><a href="https://x.com/yetone/status/2137357505726726215" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article><article class="node rd" id="node-1">
+        <div class="when"><b>12-28</b>08:40</div><div class="card">
+          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">Grace 开局</span></div>
+          <h3>「刚刚半个小时写的语言性能已经比 blood 强了 😋」</h3>
+          <p>战争的起点。Grace 仓库当天才建，作者宣称半小时写出的语言已经快过 Anomaly（OpenCode 团队）的 Blood——这波新语言浪潮的参照系。</p>
+          <div class="thumbs">
+            <figure><img src="assets/grace-halfhour-1.jpg" alt="Grace 半小时帖配图 1" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-28 08:40"></figure>
+            <figure><img src="assets/grace-halfhour-2.jpg" alt="Grace 半小时帖配图 2" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-28 08:40"></figure>
+          </div>
+          <div class="foot"><span class="eng">211 likes · 52,661 views</span><a href="https://x.com/localhost_4173/status/2137347874862313568" target="_blank" rel="noopener">原帖 ↗</a></div>
+        </div>
+      </article></div>
+</div>
+</section>
+<div class="hero" id="about">
   <div class="wrap">
     <p class="eyebrow">Benchmark War Archive · Since 2026-12-28 · X 现场记录 · 持续更新</p>
-    <h1><span class="h-ichor">ICHOR</span> <span class="h-vs">vs</span> <span class="h-grace">GRACE</span></h1>
+    <h2><span class="h-ichor">ICHOR</span> <span class="h-vs">vs</span> <span class="h-grace">GRACE</span></h2>
     <p class="hero-title-zh">神血与恩典：一场仍在进行的编程语言军备竞赛</p>
     <div class="hero-grid">
       <p class="hero-sub">yetone 造了 Ichor（神血），egoist 造了 Grace（恩典），两人在 X 上用海报、几何均值和 240 字节的 ELF 互轰。本馆逐条存档原帖、原图、数字与争议——谁的话是原话，谁的数字打了折，都能查到出处。</p>
       <figure class="hero-posters">
         <div class="hp-row">
-          <img src="assets/grace-poster-yaoyao.jpg" alt="Grace 遥遥领先海报" data-cap="Grace 0.3.6 vs Ichor 0.4.1 · 原帖 https://x.com/localhost_4173/status/2138256340980301979">
-          <img src="assets/ichor-v012-poster.jpg" alt="Ichor v0.12.0 战报图" data-cap="Ichor v0.12.0 vs Grace v0.3.8/v0.3.9 · 原帖 https://x.com/yetone/status/2138439231605465359">
+          <img src="assets/grace-v040-poster.jpg" alt="Grace 最新战力图" data-cap="Grace 0.4.0 vs Ichor 0.12.0 · 原帖 https://x.com/localhost_4173/status/2138463584980197421">
+          <img src="assets/ichor-v012-poster.jpg" alt="Ichor 最新战力图" data-cap="Ichor v0.12.0 vs Grace v0.3.8/v0.3.9 · 原帖 https://x.com/yetone/status/2138439231605465359">
         </div>
-        <figcaption>左：Grace「遥遥领先」17/17 海报 · 右：Ichor v0.12.0 双架构战报。点击放大。</figcaption>
+        <figcaption>双方最新战力图 · 左：Grace 0.4.0「哥别来了」14/17（12-31 10:33）· 右：Ichor v0.12.0 双架构 31/34（12-31 08:56）。由本馆判断更新，点击放大看原图。</figcaption>
       </figure>
     </div>
     <div class="statbar">
-      <div class="stat"><div class="n">24<span class="unit">条</span></div><div class="l">已存档相关帖子 · 自 12-28 Grace 开火起持续更新</div></div>
+      <div class="stat"><div class="n">25<span class="unit">条</span></div><div class="l">已存档相关帖子 · 自 12-28 Grace 开火起持续更新</div></div>
       <div class="stat"><div class="n">164,247</div><div class="l">单帖最高浏览 · Ichor 发布帖（716 赞）</div></div>
-      <div class="stat"><div class="n">17/17</div><div class="l">Grace 海报宣称全胜 · 几何均值 4.21×</div></div>
+      <div class="stat"><div class="n">14/17</div><div class="l">Grace 0.4.0 最新海报 · 几何均值 1.25×</div></div>
       <div class="stat"><div class="n">31/34</div><div class="l">Ichor v0.12 回敬 · 双架构运行胜出</div></div>
     </div>
   </div>
 </div>
 
-<main>
+
 <section id="fighters">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-no">01</span><h2>双选手</h2></div>
+    <div class="sec-head"><h2>双选手</h2></div>
     <p class="sec-desc">同一条赛道：自举编译器、静态验证、大标准库、零外部工具链。打法却完全相反——一个写工程报告，一个发梗图。</p>
     <div class="fighters">
       <article class="fighter cy reveal">
         <p class="corner">Ichor · 神血</p>
-        <h3>Ichor</h3>
+        <div class="fighter-head"><span class="work-icon"><img class="avatar" src="assets/gh-yetone.jpg" alt="Ichor GitHub 图标"><img class="avatar-sm" src="assets/avatar-yetone.jpg" alt="@yetone 头像"></span><div><h3>Ichor</h3><p class="epithet">「神血铸剑师」· 零依赖的纯粹主义者 · 双架构打穿者</p></div></div>
         <p class="who"><a href="https://x.com/yetone" target="_blank" rel="noopener">@yetone ↗</a> · <a href="https://ichorlang.org" target="_blank" rel="noopener">ichorlang.org ↗</a> · <a href="https://github.com/yetone/ichor" target="_blank" rel="noopener">GitHub ↗</a></p>
         <span class="style">工程报告体</span>
         <p>每帖必带版本号、双架构、ABBA 轮数、校验和 bit-exact、soundness audit、防作弊声明、诚实标注边界、复现链接。发帖频率低，但每条都是长文战报。叙事核心是<b>纯粹</b>：编译器、运行时、标准库、官网生成器 100% 纯 .ichor 自举，仓库里 0 行其他语言。</p>
@@ -83,12 +262,12 @@
         <ul>
           <li>代表作 <b><a href="https://x.com/yetone/status/2138001161890476321" target="_blank" rel="noopener">发布帖 · 16.4 万浏览</a></b></li>
           <li>杀手锏 <b>240 B 静态 ELF64</b></li>
-          <li>最新战报 <b>v0.12.0 · 31/34</b></li>
+          <li>最新战报 <b>逐项核查 Grace 0.4.0 海报</b></li>
         </ul>
       </article>
       <article class="fighter rd reveal">
         <p class="corner">Grace · 恩典</p>
-        <h3>Grace</h3>
+        <div class="fighter-head"><span class="work-icon"><img class="avatar" src="assets/gh-egoist.jpg" alt="Grace GitHub 图标"><img class="avatar-sm" src="assets/avatar-localhost_4173.jpg" alt="@localhost_4173 头像"></span><div><h3>Grace</h3><p class="epithet">「恩典的狂信徒」· 抄血者 · 半小时造语言的低空飞行员</p></div></div>
         <p class="who"><a href="https://x.com/localhost_4173" target="_blank" rel="noopener">@localhost_4173（低空飞行）↗</a> · <a href="https://github.com/egoist/grace" target="_blank" rel="noopener">GitHub egoist/grace ↗</a> · <a href="https://grace.egoist.dev" target="_blank" rel="noopener">grace.egoist.dev ↗</a></p>
         <span class="style">梗图体</span>
         <p>一句话加一张海报，自嘲拉满。Grace 之名来自他痴迷的 Grace Ashcroft——自述「醒着睡着脑子里只想 Grace Ashcroft 和 Vibe Coding」。被质疑时不辩解，把火转给 Blood，或者干脆认领 slop。</p>
@@ -103,212 +282,10 @@
   </div>
 </section>
 
-<section id="timeline">
-  <div class="wrap">
-    <div class="sec-head"><span class="sec-no">02</span><h2>战报时间线</h2></div>
-    <p class="sec-desc">全部时间为北京时间，最新战报在最上方。青色为 Ichor 方，红色为 Grace 方，黄色为旁观者与第三方。图片均为原帖配图存档，点击放大；每节点附原帖链接与抓取时的互动数据。</p>
-    <div class="tl-layout"><nav class="tl-nav" aria-label="时间线导航"><p class="tl-nav-head">最新在前 ↓</p><a class="tl-nav-item rd" href="#node-18"><span class="d">12-31 10:33</span><span class="t">「哥别来了」Grace 0.4.0 海报回敬：1.25×…</span></a><a class="tl-nav-item cy" href="#node-17"><span class="d">12-31 08:56</span><span class="t">Ichor v0.12.0「双架构直接打穿」：31/…</span></a><a class="tl-nav-item cy" href="#node-16"><span class="d">12-31 05:49</span><span class="t">Ichor v0.8.0：用 Grace 自己的脚本…</span></a><a class="tl-nav-item cy" href="#node-15"><span class="d">12-30 23:48</span><span class="t">「我就不浪费 token 了」Sidra 下场…</span></a><a class="tl-nav-item rd" href="#node-14"><span class="d">12-30 20:50</span><span class="t">最新版性能对比，Grace 遥遥领先</span></a><a class="tl-nav-item rd" href="#node-13"><span class="d">12-30 18:39</span><span class="t">我的妈呀，GitHub 怎么标记了我刚造一天的 sl…</span></a><a class="tl-nav-item rd" href="#node-12"><span class="d">12-30 14:30</span><span class="t">Grace v0.3 替换掉了 LLVM 和 C 运…</span></a><a class="tl-nav-item am" href="#node-11"><span class="d">12-30 14:15</span><span class="t">这些语言，包括那什么很快的编译器，有一个算一个都是 …</span></a><a class="tl-nav-item cy" href="#node-10"><span class="d">12-30 04:13</span><span class="t">Ichor 0.1.0 vs Grace 0.2.1…</span></a><a class="tl-nav-item cy" href="#node-9"><span class="d">12-30 03:56</span><span class="t">造完了。新的系统级编程语言：Ichor（神血）。</span></a><a class="tl-nav-item am" href="#node-8"><span class="d">12-29 00:19</span><span class="t">Foundation 下场：10/12 快过 Gra…</span></a><a class="tl-nav-item rd" href="#node-7"><span class="d">12-28 21:36</span><span class="t">Grace 语言标准库加入了 TOML &amp; YAML…</span></a><a class="tl-nav-item cy" href="#node-6"><span class="d">12-28 19:21</span><span class="t">Head-to-head telemetry vs …</span></a><a class="tl-nav-item am" href="#node-5"><span class="d">12-28 17:10</span><span class="t">在 yetone 老师的启发下搞出来这个面向 ben…</span></a><a class="tl-nav-item am" href="#node-4"><span class="d">12-28 11:20</span><span class="t">经典 cherry pick 一个 benchmar…</span></a><a class="tl-nav-item rd" href="#node-3"><span class="d">12-28 11:08</span><span class="t">最多能比 blood 快三倍的语言来了 🤣</span></a><a class="tl-nav-item cy" href="#node-2"><span class="d">12-28 09:18</span><span class="t">实现一个比 Grace 好 100 倍的编程语言——…</span></a><a class="tl-nav-item rd" href="#node-1"><span class="d">12-28 08:40</span><span class="t">刚刚半个小时写的语言性能已经比 blood 强了 😋</span></a></nav><div class="timeline"><article class="node rd reveal" id="node-18">
-        <div class="when"><b>12-31</b>10:33</div><div class="card">
-          <div class="meta"><span class="author">@localhost_4173</span><span class="tag hot">最新战报</span></div>
-          <h3>「哥别来了」——Grace 0.4.0 海报回敬 Ichor v0.12.0</h3>
-          <p>Grace 方引用 Ichor v0.12.0 战报帖，只回四个字，附一张新海报：Grace 0.4.0 vs Ichor 0.12.0（Ryzen 7 9700X），宣称 17 项赢 14 项、几何均值 1.25×，sieve_50m 3.26×、heap 2.85×；静态 ELF64 压到 197 B（vs Ichor 240 B），自举 196ms，冷编译 6/6。输掉的三项是 mandelbrot、tail_lcg、nbody。版本差这张牌这次轮到 Grace 打——但对手已经是最新版。</p>
-          <div class="claims"><span class="claim"><b>14/17 胜出</b></span><span class="claim">几何均值 <b>1.25×</b></span><span class="claim">ELF <b>197 B vs 240 B</b></span></div>
-          <div class="thumbs"><figure><img src="assets/grace-v040-poster.jpg" alt="Grace 0.4.0 vs Ichor 0.12.0 海报" loading="lazy" data-cap="原帖海报 · @localhost_4173 12-31 10:33"></figure></div>
-          <div class="foot"><span class="eng">37 likes · 4,494 views</span><a href="https://x.com/localhost_4173/status/2138463584980197421" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node cy reveal" id="node-17">
-        <div class="when"><b>12-31</b>08:56</div><div class="card">
-          <div class="meta"><span class="author">@yetone</span><span class="tag">战报</span></div>
-          <h3>Ichor v0.12.0「双架构直接打穿」：31/34 胜出</h3>
-          <p>引用 Grace 那张「遥遥领先」海报正面回击。vs Grace v0.3.9（Apple M6 ARM64）标准库 8/8 全胜、代码生成 8/9；vs v0.3.8（Linux x86-64）代码生成 9/9 全胜、标准库 6/8、冷编译 6/6（含全量自举 2.72s vs 3.05s）。也诚实标注了边界：Grace 在 M6 上加了多线程并行自举，sha256/sort 仍有微差。Grace 随后以 v0.4.0 海报回敬，见上方最新节点。</p>
-          <div class="claims"><span class="claim"><b>31/34 胜出</b></span><span class="claim">ARM64 标准库 <b>0.78×</b></span><span class="claim">x64 代码生成 <b>0.71×</b></span></div>
-          <div class="foot"><span class="eng">44 likes · 11,396 views</span><a href="https://x.com/yetone/status/2138439231605465359" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node cy reveal" id="node-16">
-        <div class="when"><b>12-31</b>05:49</div><div class="card">
-          <div class="meta"><span class="author">@yetone</span><span class="tag hot">反杀</span></div>
-          <h3>Ichor v0.8.0：用 Grace 自己的脚本重跑，「6/6 赛道全部反杀」</h3>
-          <p>yetone 直接拿 Grace v0.3.8 官方的 paired ABBA 压测脚本，bench/*.ichor 一行未改，在双架构重跑：极简静态 ELF64 240 字节 vs Grace 5,712 字节（小 23.8×）；ARM64 标准库几何均值 0.82×、代码生成 0.88×–0.92×；x86-64 代码生成 0.82×；冷编译双架构 6/6 全胜。</p>
-          <div class="claims"><span class="claim"><b>6/6 赛道反杀</b></span><span class="claim">ELF <b>240 B vs 5,712 B</b></span><span class="claim">冷编译 <b>6/6</b></span></div>
-          <div class="thumbs"><figure><img src="assets/ichor-v08-poster.jpg" alt="Ichor v0.8 战报图" loading="lazy" data-cap="原帖战报图 · @yetone 12-31 05:49"></figure></div>
-          <div class="foot"><span class="eng">48 likes · 10,877 views</span><a href="https://x.com/yetone/status/2138392049514934467" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node cy reveal" id="node-15">
-        <div class="when"><b>12-30</b>23:48</div><div class="card">
-          <div class="meta"><span class="author">@yetone</span><span class="tag">第三方下场</span></div>
-          <h3>「我就不浪费 token 了，这次都不用我出牌」</h3>
-          <p>yetone 转评 Grace「遥遥领先」海报，附上第三方语言 Sidra 0.9 vs Grace 0.2.17 的 TOML &amp; YAML 图：Sidra 宣称 TOML 快 Grace 2.2×、YAML 快 2.6×。Grace 作者三分钟后回复：「那是旧版，@nameoverflow_ 更新一下」——版本差攻防已经变成双方的口头禅。</p>
-          <div class="claims"><span class="claim">Sidra TOML <b>2.2× Grace</b></span><span class="claim">YAML <b>2.6× Grace</b></span></div>
-          <div class="thumbs"><figure><img src="assets/sidra-vs-grace.jpg" alt="Sidra vs Grace TOML 与 YAML 对比图" loading="lazy" data-cap="原帖配图 · @yetone 12-30 23:48"></figure></div>
-          <div class="foot"><span class="eng">93 likes · 33,060 views</span><a href="https://x.com/yetone/status/2138301184561823767" target="_blank" rel="noopener">原帖 ↗</a><a href="https://x.com/localhost_4173/status/2138301846569861450" target="_blank" rel="noopener">回应帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node rd reveal" id="node-14">
-        <div class="when"><b>12-30</b>20:50</div><div class="card">
-          <div class="meta"><span class="author">@localhost_4173</span><span class="tag hot">主海报</span></div>
-          <h3>「最新版性能对比，Grace 遥遥领先」</h3>
-          <p>Grace 0.3.6 vs Ichor 0.4.1，Ryzen 7 9700X，17 项全胜、几何均值 4.21×：mandelbrot 28.1×、sha256 22×、base64 13.2×。注意——<b>打的是旧版 Ichor</b>，此时 Ichor 已迭代多版。海报全文见下方展厅。</p>
-          <div class="claims"><span class="claim"><b>17/17 全胜</b></span><span class="claim">几何均值 <b>4.21×</b></span><span class="claim">mandelbrot <b>28.1×</b></span></div>
-          <div class="foot"><span class="eng">54 likes · 59,890 views</span><a href="https://x.com/localhost_4173/status/2138256340980301979" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node rd reveal" id="node-13">
-        <div class="when"><b>12-30</b>18:39</div><div class="card">
-          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">自嘲</span></div>
-          <h3>「我的妈呀，GitHub 怎么标记了我刚造一天的 slop 语言」</h3>
-          <p>GitHub 把 Grace 识别成了一种语言。作者把 slop 这个骂名直接认领成梗。</p>
-          <div class="thumbs">
-            <figure><img src="assets/grace-slop-1.jpg" alt="Grace slop 帖配图 1" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-30 18:39"></figure>
-            <figure><img src="assets/grace-slop-2.jpg" alt="Grace slop 帖配图 2" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-30 18:39"></figure>
-          </div>
-          <div class="foot"><span class="eng">78 likes · 19,023 views</span><a href="https://x.com/localhost_4173/status/2138223373708914693" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node rd reveal" id="node-12">
-        <div class="when"><b>12-30</b>14:30</div><div class="card">
-          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">纯粹叙事</span></div>
-          <h3>「Grace v0.3 替换掉了 LLVM 和 C 运行时，现在一切都是用 Grace 自身编译，零外部依赖」</h3>
-          <p>15 分钟后 Grace 方回应质疑的方式是发新版：追平 Ichor 的「零外部依赖」叙事。</p>
-          <div class="thumbs"><figure><img src="assets/grace-v03-cover.jpg" alt="Grace v0.3 帖视频封面" loading="lazy" data-cap="原帖视频封面帧 · @localhost_4173 12-30 14:30"></figure></div>
-          <div class="foot"><span class="eng">43 likes · 6,924 views</span><a href="https://x.com/localhost_4173/status/2138160656918683972" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node am reveal" id="node-11">
-        <div class="when"><b>12-30</b>14:15</div><div class="card">
-          <div class="meta"><span class="author">@unixzii</span><span class="tag hot">旁观者开炮</span></div>
-          <h3>「这些语言，包括那什么很快的编译器，有一个算一个都是 ai slop」</h3>
-          <p>本来想学习新兴语言，结果把 GPT 都看笑了。5.4 万浏览——质疑方的声音和战报本身传播量同级。</p>
-          <div class="thumbs">
-            <figure><img src="assets/unixzii-1.jpg" alt="unixzii 帖配图 1" loading="lazy" data-cap="原帖配图 · @unixzii 12-30 14:15"></figure>
-            <figure><img src="assets/unixzii-2.jpg" alt="unixzii 帖配图 2" loading="lazy" data-cap="原帖配图 · @unixzii 12-30 14:15"></figure>
-            <figure><img src="assets/unixzii-3.jpg" alt="unixzii 帖配图 3" loading="lazy" data-cap="原帖配图 · @unixzii 12-30 14:15"></figure>
-            <figure><img src="assets/unixzii-4.jpg" alt="unixzii 帖配图 4" loading="lazy" data-cap="原帖配图 · @unixzii 12-30 14:15"></figure>
-          </div>
-          <div class="foot"><span class="eng">240 likes · 53,606 views</span><a href="https://x.com/unixzii/status/2138156938890465494" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node cy reveal" id="node-10">
-        <div class="when"><b>12-30</b>04:13</div><div class="card">
-          <div class="meta"><span class="author">@yetone</span><span class="tag">三方实测</span></div>
-          <h3>Ichor 0.1.0 vs Grace 0.2.17 vs Blood 0.0.26</h3>
-          <p>发布 17 分钟后补三方同机实测（M4 Pro，13/13 校验和比特一致）：8 项标准库比 Grace 快 1.17×；等价计算量的代码生成比 Grace 快 1.04×。同时反汇编指控 Grace 对 tail_lcg 用了 O(log N) 快速幂、对 vec_sum 做了 500 轮循环外提——<b>「算法级优化算不算作弊」成为核心争议</b>。</p>
-          <div class="claims"><span class="claim">标准库 <b>1.17× Grace</b></span><span class="claim">代码生成 <b>1.04× Grace</b></span><span class="claim">churn <b>4.73×</b></span></div>
-          <div class="foot"><span class="eng">24 likes · 19,107 views</span><a href="https://x.com/yetone/status/2138005395037921434" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node cy reveal" id="node-9">
-        <div class="when"><b>12-30</b>03:56</div><div class="card">
-          <div class="meta"><span class="author">@yetone</span><span class="tag hot">全场最高传播</span></div>
-          <h3>「造完了。新的系统级编程语言：Ichor（神血）。」</h3>
-          <p>Ichor 正式发布。编译器、运行时、自举器、测试框架、Wasm32 后端、压测框架到零 JS 官网生成器，整个仓库 100% 纯 .ichor，0 行 Go/C/Rust/Python/Shell/JS，Stage-1 == Stage-2 字节级不动点。双轨基准：纯标量轨几何平均 0.95× Clang -O3 的 C、1.20× Go。</p>
-          <div class="claims"><span class="claim">纯标量 <b>0.95× Clang C</b></span><span class="claim"><b>1.20× Go 1.25</b></span><span class="claim">防作弊审计 <b>14/14</b></span></div>
-          <div class="thumbs"><figure><img src="assets/ichor-launch.jpg" alt="Ichor 发布帖配图" loading="lazy" data-cap="原帖配图（视频封面）· @yetone 12-30 03:56"></figure></div>
-          <div class="foot"><span class="eng">716 likes · 164,247 views</span><a href="https://x.com/yetone/status/2138001161890476321" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node am reveal" id="node-8">
-        <div class="when"><b>12-29</b>00:19</div><div class="card">
-          <div class="meta"><span class="author">@brombinmirko</span><span class="tag hot">方法论指控</span></div>
-          <h3>Foundation 下场：10/12 快过 Grace 与 Blood——并指出溢出检查不对等</h3>
-          <p>第三方语言 Foundation 1.7.5 作者拿同样的程序在自己机器上重跑，宣称 12 项赢 10 项、2 项持平。更重要的是他指出：<b>原图里 Grace 关了溢出检查，Blood 却开着</b>。这是整场战争第一条具体的方法论指控。</p>
-          <div class="claims"><span class="claim">Foundation <b>10/12 胜</b></span><span class="claim">指控 <b>溢出检查开/关不对等</b></span></div>
-          <div class="foot"><span class="eng">22 likes · 1,627 views</span><a href="https://x.com/brombinmirko/status/2137584236613775685" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node rd reveal" id="node-7">
-        <div class="when"><b>12-28</b>21:36</div><div class="card">
-          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">标准库扩军</span></div>
-          <h3>「Grace 语言标准库加入了 TOML &amp; YAML，比 Rust 快 30x 🤣」</h3>
-          <p>战场从代码生成扩到标准库。30 倍这个量级后来成为 Grace 海报的招牌数字风格。</p>
-          <div class="claims"><span class="claim">宣称 <b>TOML/YAML 30× Rust</b></span></div>
-          <div class="thumbs"><figure><img src="assets/grace-toml.jpg" alt="Grace TOML 帖配图" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-28 21:36"></figure></div>
-          <div class="foot"><span class="eng">26 likes · 9,232 views</span><a href="https://x.com/localhost_4173/status/2137543146112471057" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node cy reveal" id="node-6">
-        <div class="when"><b>12-28</b>19:21</div><div class="card">
-          <div class="meta"><span class="author">@yetone</span><span class="tag">Ichor 亮相</span></div>
-          <h3>Head-to-head telemetry vs Grace 0.2.5</h3>
-          <p>Ichor 尚未正式发布，yetone 先发一份英文遥测报告：Apple M4 Pro、7 轮 ABBA、8/8 校验和 bit-exact、8/8 Kampfer 防作弊健全性审计。工程报告体的打法从第一帖就定型。</p>
-          <div class="claims"><span class="claim">校验和 <b>8/8 bit-exact</b></span><span class="claim">防作弊审计 <b>8/8</b></span></div>
-          <div class="foot"><span class="eng">3 likes · 3,172 views</span><a href="https://x.com/yetone/status/2137509308124586434" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node am reveal" id="node-5">
-        <div class="when"><b>12-28</b>17:10</div><div class="card">
-          <div class="meta"><span class="author">@kenpusney</span><span class="tag">梗扩散</span></div>
-          <h3>「在 yetone 老师的启发下搞出来这个面向 benchmark 的编程语言。627x Grace」</h3>
-          <p>梗开始扩散：人人造一门「面向跑分」的语言来刷倍数。此后还出现了 TAS（面向 Any% 跑分）等同类作品——大家心知肚明，这是半认真半玩梗的军备竞赛。</p>
-          <div class="claims"><span class="claim">宣称 <b>627× Grace</b></span></div>
-          <div class="foot"><span class="eng">18 likes · 3,827 views</span><a href="https://x.com/kenpusney/status/2137476376337015113" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node am reveal" id="node-4">
-        <div class="when"><b>12-28</b>11:20</div><div class="card">
-          <div class="meta"><span class="author">@daisypetalstop</span><span class="tag">旁观者质疑</span></div>
-          <h3>「经典 cherry pick 一个 benchmark 然后 claim 超越了 abcdefg」</h3>
-          <p>第一条质疑出现。Grace 作者的回应不是解释方法论，而是回了一句「你怎么黑 blood」——把质疑转嫁给被比较的对象。</p>
-          <div class="foot"><span class="eng">1 likes · 3,036 views</span><a href="https://x.com/daisypetalstop/status/2137388204080902410" target="_blank" rel="noopener">质疑帖 ↗</a><a href="https://x.com/localhost_4173/status/2137411965911970231" target="_blank" rel="noopener">回应帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node rd reveal" id="node-3">
-        <div class="when"><b>12-28</b>11:08</div><div class="card">
-          <div class="meta"><span class="author">@localhost_4173</span><span class="tag hot">高传播</span></div>
-          <h3>「最多能比 blood 快三倍的语言来了 🤣」</h3>
-          <p>两小时后加码：从「比 Blood 强」到「最多快三倍」。7.3 万浏览，是 Grace 方传播最高的一帖。</p>
-          <div class="claims"><span class="claim">宣称 <b>≤3× Blood</b></span></div>
-          <div class="thumbs"><figure><img src="assets/grace-3x.jpg" alt="Grace 三倍帖配图" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-28 11:08"></figure></div>
-          <div class="foot"><span class="eng">84 likes · 73,485 views</span><a href="https://x.com/localhost_4173/status/2137385195011772734" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node cy reveal" id="node-2">
-        <div class="when"><b>12-28</b>09:18</div><div class="card">
-          <div class="meta"><span class="author">@yetone</span><span class="tag">调侃</span></div>
-          <h3>「实现一个比 Grace 好 100 倍的编程语言——提示词已经准备好了」</h3>
-          <p>yetone 转评 Grace 的开局帖，半开玩笑地亮出提示词。此时没人知道他手里已经有一门快造完的语言。</p>
-          <div class="foot"><span>转评</span><a href="https://x.com/yetone/status/2137357505726726215" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article>
-<article class="node rd reveal" id="node-1">
-        <div class="when"><b>12-28</b>08:40</div><div class="card">
-          <div class="meta"><span class="author">@localhost_4173</span><span class="tag">Grace 开局</span></div>
-          <h3>「刚刚半个小时写的语言性能已经比 blood 强了 😋」</h3>
-          <p>战争的起点。Grace 仓库当天才建，作者宣称半小时写出的语言已经快过 Anomaly（OpenCode 团队）的 Blood——这波新语言浪潮的参照系。</p>
-          <div class="thumbs">
-            <figure><img src="assets/grace-halfhour-1.jpg" alt="Grace 半小时帖配图 1" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-28 08:40"></figure>
-            <figure><img src="assets/grace-halfhour-2.jpg" alt="Grace 半小时帖配图 2" loading="lazy" data-cap="原帖配图 · @localhost_4173 12-28 08:40"></figure>
-          </div>
-          <div class="foot"><span class="eng">211 likes · 52,661 views</span><a href="https://x.com/localhost_4173/status/2137347874862313568" target="_blank" rel="noopener">原帖 ↗</a></div>
-        </div>
-      </article></div></div></div>
-</section>
-
-<section id="posters">
-  <div class="wrap">
-    <div class="sec-head"><span class="sec-no">03</span><h2>海报展厅</h2></div>
-    <p class="sec-desc">两张主海报并排对峙。左边是 Grace 的米白红黑排版，右边是 Ichor 的深蓝黑加青——这场战争的视觉语言本身就值得存档。点击看大图。</p>
-    <div class="posters">
-      <article class="poster rd reveal">
-        <div class="ph"><h3>Grace「遥遥领先」</h3><span>12-30 20:50 · @localhost_4173</span></div>
-        <img src="assets/grace-poster-yaoyao.jpg" alt="Grace vs Ichor 17/17 海报" loading="lazy" data-cap="Grace 0.3.6 vs Ichor 0.4.1 · 原帖 https://x.com/localhost_4173/status/2138256340980301979">
-        <p class="cap"><b>解读：</b>Grace 0.3.6 vs <b>Ichor 0.4.1</b>，Ryzen 7 9700X，8 项标准库 + 9 项代码生成 17/17 全胜，几何均值 4.21×，15/17 峰值内存更低，ELF 8–45 KiB vs 263 KiB。排版秩序拉满，但对手版本已经落后多版——<b>版本差是这张海报的第一武器</b>。</p>
-      </article>
-      <article class="poster cy reveal">
-        <div class="ph"><h3>Ichor v0.12.0 战报</h3><span>12-31 08:56 · @yetone</span></div>
-        <img src="assets/ichor-v012-poster.jpg" alt="Ichor v0.12.0 vs Grace 双架构战报图" loading="lazy" data-cap="Ichor v0.12.0 vs Grace v0.3.8/v0.3.9 · 原帖 https://x.com/yetone/status/2138439231605465359">
-        <p class="cap"><b>解读：</b>yetone 引用左图正面回击：用 <b>Grace 官方 ABBA 脚本</b>、bench 源码零改动，vs 最新版 Grace 双架构 31/34 胜出，240 B 静态 ELF。图脚还标注了回滚开关与诚实边界——工程报告体连海报都带脚注。</p>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section id="disputes">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-no">04</span><h2>争议与方法论</h2></div>
-    <p class="sec-desc">数字之外，这场战争真正留下的是一组基准测试的方法论问题——每一条都先在战报里吵过，才轮到第三方来定规则。</p>
+    <div class="sec-head"><h2>争议与方法论</h2></div>
+    <p class="sec-desc">数字之外，这场战争真正留下的是一组基准测试的方法论问题——每一条都来自双方原帖与旁观者的公开讨论。</p>
     <div class="grid2">
       <article class="dcard reveal"><p class="k">Dispute 01</p><h3>版本差是核心武器</h3>
         <p>Grace 海报打 Ichor 0.4.1，yetone 回敬时用 Grace 自己的脚本加最新版 Grace。双方一天能发多个版本，<b>谁的战报里对方版本旧，谁的数字就好看</b>。中立基准必须钉死版本与 commit，并能一条命令重跑。</p></article>
@@ -319,39 +296,15 @@
       <article class="dcard reveal"><p class="k">Dispute 04</p><h3>浮点收缩与向量化</h3>
         <p>FMA 收缩加自动向量化能让 mandelbrot 快一个数量级，但浮点结果与严格 IEEE 不同。yetone 的纯标量轨明说「严禁 FMA 收缩」，Grace 海报的 28.1× 则来自 8 路 AVX2。<b>不分严格轨/默认轨，这题没法比。</b></p></article>
     </div>
-
-    <article class="lab reveal">
-      <p class="k">Third-party Lab · 本馆实测</p>
-      <h3>双方都没提的一刀：release 包开箱能不能跑</h3>
-      <p>战报全是在自举构建环境里测的。我们用官方 GitHub release 预编译包（SHA256 与官方校验一致）在 x86_64 Linux 上跑了三道朴素等价题（Sieve / Mandelbrot / Collatz，C 用 clang -O3 当尺子，ABBA 交错 7 轮中位数）。<b>共享 CPU 本机实测，不是正式排名</b>——但开箱能不能跑，与机器无关。</p>
-      <table>
-        <tr><th>检查项</th><th>Ichor v0.12.0</th><th>Grace v0.4.0</th></tr>
-        <tr><td>release 包开箱运行</td><td><span class="bad">单独下载二进制跑不起来</span>：编译器默认从当前目录读 runtime/runtime.ichor 与 std/ 源码，release 包没带、缺失也不报错，静默产出引用未定义运行时符号的坏产物（v0.11.0 同样）；在仓库副本目录内编译三题全通，自举 Stage-1 == Stage-2 且与 release 二进制 SHA256 一致——是打包缺件，不是语言坏了</td><td><span class="good">三题跑通</span></td></tr>
-        <tr><td>Collatz 整数代码生成</td><td>纯标量约 <span class="num">104ms</span>（退出码验证结果正确）</td><td><span class="num">104ms</span>，与 Ichor 同档，约 C（231ms）的 2.2 倍速度</td></tr>
-        <tr><td>Mandelbrot 输出</td><td>与 C 参考不一致</td><td><span class="num">11.4ms</span> 最快，但输出 <span class="num">13445320 ≠</span> C 的 <span class="num">13447454</span>（默认 FMA 收缩 + AVX2 向量化）</td></tr>
-        <tr><td>JSON 遍历（9.25 万条）</td><td><span class="bad">不支持</span>：JsonDoc 只有根级访问，够不到根对象内的 items 数组</td><td><span class="bad">25.2 秒</span>：std.json 无迭代器/decode，只能逐次 get_path_i64 从根重扫，O(n²)；解析器本身不慢，5,000 条全程 0.08 秒——是 API 完整性问题</td></tr>
-        <tr><td>冷编译</td><td><span class="num">16–23ms</span>（但产物跑不起来）</td><td><span class="num">32–61ms</span></td></tr>
-      </table>
-      <p>结论：两家的标量代码生成确实强（Collatz 均约 C 的 2.2 倍），争议也确实都成立。但标准库 API 都是「演示够用、真实负载露馅」：一个打包漏发 runtime 且不报错，一个遍历大数组只能 O(n²)。战报测的是「自举环境里的上限」，用户拿到的是「release 包的下限」——第三方基准的第一刀，就砍在这里。</p>
-    </article>
-  </div>
-</section>
-
-<section id="live-feed">
-  <div class="wrap">
-    <p class="eyebrow">Live Feed · 自动抓取</p>
-    <h2>最新动态</h2>
-    <p class="section-note">由 GitHub Actions 每 6 小时自动抓取两家新帖存档，无需人工更新。<span id="feed-updated"></span></p>
-    <div id="feed-list"><p class="section-note">加载中…</p></div>
   </div>
 </section>
 
 <section id="archive">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-no">05</span><h2>原始出处档案</h2></div>
-    <p class="sec-desc">存档的全部 24 条相关帖子（北京时间，互动数据为各轮抓取时快照，最新一轮 2026-12-31 11:34 北京时间）。点作者名筛选，点链接回原帖核对。</p>
+    <div class="sec-head"><h2>原始出处档案</h2></div>
+    <p class="sec-desc">存档的全部 25 条相关帖子（北京时间，互动数据为各轮抓取时快照，最新一轮 2026-12-31 15:21 北京时间）。点作者名筛选，点链接回原帖核对。</p>
     <div class="filters" role="group" aria-label="按作者筛选">
-      <button class="on" data-f="all">全部 24</button>
+      <button class="on" data-f="all">全部 25</button>
       <button data-f="yetone">@yetone · Ichor</button>
       <button data-f="localhost_4173">@localhost_4173 · Grace</button>
       <button data-f="other">旁观者 / 第三方</button>
@@ -384,6 +337,7 @@
 <tr data-g="yetone"><td class="t">12-31 07:45</td><td class="a cy">@yetone</td><td class="x">受 Karpathy 软件工厂（autoresearch / Alma v0.4.3210 的看板和 Legion 里。 核心思路很简单：不再指…</td><td class="n">37,508</td><td class="n">597</td><td><a href="https://x.com/yetone/status/2138421135159230594" target="_blank" rel="noopener">原帖 ↗</a></td></tr>
 <tr data-g="yetone"><td class="t">12-31 08:56</td><td class="a cy">@yetone</td><td class="x">来交最新战报了：Ichor v0.12.0 正式发布，双架构直接打穿 🔥 全程 0% LLVM / 0% Clang / 0% MSVC、100…</td><td class="n">11,396</td><td class="n">44</td><td><a href="https://x.com/yetone/status/2138439231605465359" target="_blank" rel="noopener">原帖 ↗</a></td></tr>
 <tr data-g="localhost_4173"><td class="t">12-31 10:33</td><td class="a rd">@localhost_4173</td><td class="x">哥别来了</td><td class="n">4,494</td><td class="n">37</td><td><a href="https://x.com/localhost_4173/status/2138463584980197421" target="_blank" rel="noopener">原帖 ↗</a></td></tr>
+<tr data-g="yetone"><td class="t">12-31 15:11</td><td class="a cy">@yetone</td><td class="x">认真看了 Grace 0.4.0（egoist/grace@1f6686f）的代码，也在同机环境下用原版 Grace 0.4.0 与 Ichor 0.12.0 做了复现验证…</td><td class="n">1,502</td><td class="n">8</td><td><a href="https://x.com/yetone/status/2138533581656039564" target="_blank" rel="noopener">原帖 ↗</a></td></tr>
       </tbody>
     </table>
     </div>
@@ -396,11 +350,11 @@
     <div>
       <h4>档案说明</h4>
       <p>本站为非官方历史整理，与 yetone、egoist（localhost_4173）及各原帖作者无关。帖子文字、图片与海报版权归原作者所有，此处仅作出处存档与评论引用；如原作者要求移除，请联系站长。</p>
-      <p>抓取方式：免登录公开通道（FxEmbed）持续抓取 @yetone 与 @localhost_4173 时间线（最新一轮 2026-12-31 11:34 北京时间，各抓 40 条、含回复），筛选相关 24 条存档。互动数据为抓取时快照，此后变化不回填。</p>
+      <p>抓取方式：免登录公开通道（FxEmbed）持续抓取 @yetone 与 @localhost_4173 时间线（最新一轮 2026-12-31 15:21 北京时间，各抓 40 条、含回复），筛选相关 25 条存档。互动数据为抓取时快照，此后变化不回填。</p>
     </div>
     <div>
-      <h4>本站实测口径</h4>
-      <p>「本馆实测」为共享 CPU VM（AMD EPYC 9D25，4 核可见）上的 pilot：官方 release 包、SHA256 校验、ABBA 交错 7 轮中位数、C 以 clang -O3 为尺。数字只说明本机量级，不是正式排名。</p>
+      <h4>收录口径</h4>
+      <p>只收录双方原帖与热门第三方讨论，数字均为原帖宣称并标注出处，本站不做自测、不下性能结论。</p>
       <p class="mono">ICHOR × GRACE WAR ARCHIVE · EST. 2026-12-28 · 持续更新</p>
     </div>
   </div>
